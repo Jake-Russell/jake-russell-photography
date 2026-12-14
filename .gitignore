@@ -1,0 +1,26 @@
+# Design/source assets
+/design_assets/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Editor and tool files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Local development
+*.log
+.env
+.env.*
+!.env.example
