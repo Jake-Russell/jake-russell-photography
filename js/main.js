@@ -1,3 +1,9 @@
+document.addEventListener('DOMContentLoaded', function () {
+  document.querySelectorAll('[data-current-year]').forEach(function (year) {
+    year.textContent = new Date().getFullYear();
+  });
+});
+
 // Open the Modal
 function openModal() {
   document.getElementById('myModal').style.display = 'block';
